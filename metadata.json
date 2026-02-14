@@ -1,0 +1,5 @@
+{
+  "name": "My TubeGenius - AI B-Roll Director",
+  "description": "A YouTube production assistant that turns scripts into visual B-roll plans and generates high-quality assets using Gemini AI.",
+  "requestFramePermissions": []
+}
