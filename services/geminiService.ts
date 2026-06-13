@@ -60,7 +60,7 @@ export const analyzeScript = async (script: string, title: string, targetAudienc
     `;
 
     const response = await retryWithBackoff<GenerateContentResponse>(() => ai.models.generateContent({
-      model: "gemini-3-pro-preview",
+      model: "gemini-3.1-flash-lite",
       contents: prompt,
       config: {
         systemInstruction: ANALYZER_SYSTEM_INSTRUCTION,
@@ -124,8 +124,8 @@ export const generateVisualAsset = async (item: BRollItem): Promise<string> => {
     // Initialize client inside function to ensure latest API key is used
     const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
 
-    // We use gemini-3-pro-image-preview for high quality images
-    const model = "gemini-3-pro-image-preview";
+    // We use gemini-3.1-flash-lite for high quality images
+    const model = "gemini-3.1-flash-lite";
     
     // Enhance prompt for specific style requested by user (dark, neon, sleek) if not present
     const enhancedPrompt = `${item.prompt}. 
